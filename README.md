@@ -168,7 +168,10 @@ Smart Luggage Weight Prediction System
 
 ## 10. 線上網站
 
-待部署完成後新增網址。
+[智慧行李重量預測系統](https://smart-luggage-2026.streamlit.app/)
+
+本系統已部署至 Streamlit Community Cloud，
+使用者可直接透過瀏覽器操作，無須另外安裝軟體。
 
 ## 11. 專題成員
 應數四 黃可嘉
