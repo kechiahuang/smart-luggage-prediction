@@ -1,0 +1,27 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.13, pytest-9.2.0, pluggy-1.6.0 -- /opt/miniconda3/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/huangkejia/Downloads/project
+plugins: anyio-4.12.1
+collecting ... collected 18 items
+
+test_validation.py::test_departure_mean PASSED                           [  5%]
+test_validation.py::test_return_mean PASSED                              [ 11%]
+test_validation.py::test_departure_sd PASSED                             [ 16%]
+test_validation.py::test_return_sd PASSED                                [ 22%]
+test_validation.py::test_risk_range PASSED                               [ 27%]
+test_validation.py::test_return_weight PASSED                            [ 33%]
+test_validation.py::test_prediction_interval PASSED                      [ 38%]
+test_validation.py::test_reproducibility PASSED                          [ 44%]
+test_validation.py::test_one_day PASSED                                  [ 50%]
+test_validation.py::test_thirty_days PASSED                              [ 55%]
+test_validation.py::test_zero_quantities PASSED                          [ 61%]
+test_validation.py::test_no_shopping PASSED                              [ 66%]
+test_validation.py::test_lower_weight_limit PASSED                       [ 72%]
+test_validation.py::test_increased_quantity PASSED                       [ 77%]
+test_validation.py::test_invalid_weight_limit PASSED                     [ 83%]
+test_validation.py::test_negative_quantity PASSED                        [ 88%]
+test_validation.py::test_decimal_quantity PASSED                         [ 94%]
+test_validation.py::test_invalid_simulation_count PASSED                 [100%]
+
+============================== 18 passed in 0.40s ==============================

@@ -1,0 +1,25 @@
+
+# Python 暫存檔案
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# RStudio 個人設定
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# macOS 系統檔案
+.DS_Store
+
+# Python 虛擬環境
+.venv/
+venv/
+
+# 備份檔案
+app_backup.py
+
+# 敏感資訊
+.env
+.streamlit/secrets.toml

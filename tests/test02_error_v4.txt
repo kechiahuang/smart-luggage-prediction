@@ -1,0 +1,19 @@
+必要欄位檢查：PASS
+數值欄位型態檢查：PASS
+必要欄位缺失值檢查：PASS
+
+========== 行李資料品質檢查 ==========
+物品重量檢查 ：FAIL
+# A tibble: 1 × 7
+     ID Category Item       Weight_g Min_g Max_g Unit 
+  <dbl> <chr>    <chr>         <dbl> <dbl> <dbl> <chr>
+1     1 夏天衣物 夏天的衣服      210   500   350 件   
+行李箱重量檢查 ：PASS
+購物重量檢查 ：PASS
+氣候分類檢查 ：PASS
+物品名稱一致性檢查：PASS
+攜帶規則檢查 ：PASS
+唯一鍵檢查：PASS
+=====================================
+最終結果：FAIL
+請修正錯誤資料後重新檢查。
